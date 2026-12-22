@@ -301,6 +301,88 @@
       </div>
  
  
+   </div>
+  </section>
+ 
+
+  <!-- ── Education ── -->
+  <section id="education">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="pub-list">
+ 
+
+        <div class="pub-item">
+          <p class="pub-title">Ph.D. in Operations Research and Logistics</p>
+          <p class="pub-authors">Wageningen University &amp; Research &middot; Wageningen, Netherlands</p>
+          <p class="pub-venue">Nov 2024 – Present &middot; FMaaS Project</p>
+        </div>
+ 
+
+        <div class="pub-item">
+          <p class="pub-title">M.Sc. in Industrial Engineering</p>
+          <p class="pub-authors">Bogazici University &middot; Istanbul, Turkey</p>
+          <p class="pub-venue">Sept 2020 – Feb 2024 &middot; Thesis: <a href="https://avesis.bogazici.edu.tr/yonetilen-tez/2fd668b3-9487-42da-83f6-19b311f9664e/significance-of-bounded-confidence-in-shaping-pluralistic-ignorance"><em>Significance of Bounded Confidence in Shaping Pluralistic Ignorance</em></a></p>
+        </div>
+ 
+
+        <div class="pub-item">
+          <p class="pub-title">B.Sc. in Management Engineering</p>
+          <p class="pub-authors">Bahcesehir University &middot; Istanbul, Turkey</p>
+          <p class="pub-venue">Sept 2015 – Jun 2020 &middot; Capstone: <em>An Innovative Digital Maturity Assessment Model for Smart Cities</em></p>
+        </div>
+ 
+
+        <div class="pub-item">
+          <p class="pub-title">Erasmus Exchange Program</p>
+          <p class="pub-authors">Universidad de Malaga &middot; Malaga, Spain</p>
+          <p class="pub-venue">Sept 2017 – Feb 2018</p>
+        </div>
+ 
+
+      </div>
     </div>
   </section>
+ 
+
+  <!-- ── Contact ── -->
+  <section id="contact" class="alt">
+    <div class="container">
+      </div>
+    </div>
+  </section>
+ 
+
+ <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p style="margin-top:0.35rem;font-size:0.76rem;color:#666;">Last updated Dec 2026</p>
+    </div>
+  </footer>
+ 
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+ 
+
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('nav-links').classList.remove('open');
+    }
+ 
+
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) current = s.id; });
+      navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
+    });
+  </script>
+ 
+
+</body>
+</html>
  
