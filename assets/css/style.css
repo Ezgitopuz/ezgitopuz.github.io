@@ -430,6 +430,26 @@ h1 {
   min-width: 4.5rem;
 }
 
+/* ── Experience two-column grid ── */
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+@media (max-width: 680px) {
+  .experience-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+
+.industry-list {
+  margin: 0.5rem 0 0 1.1rem;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+.industry-list li { margin-bottom: 0.2rem; }
+
 /* ── Teaching ── */
 .teach-block { margin-bottom: 2.2rem; }
 .teach-block:last-child { margin-bottom: 0; }
